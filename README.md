@@ -20,7 +20,9 @@ npm run build
 npm run preview
 ```
 
-`dist/` is a static site and can be hosted on Netlify, Vercel, or any static host.
+`dist/` is a static site. The live demo is on GitHub Pages: https://rajshreejajoo.github.io/Crowd-Management-System/
+
+Source: https://github.com/RajshreeJajoo/Crowd-Management-System
 
 ## Configuration
 
